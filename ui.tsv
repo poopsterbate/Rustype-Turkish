@@ -1,0 +1,255 @@
+Language	Dil
+System	Sistem
+Setup	Kurulum
+Rustype Setup	Rustype Kurulumu
+Uninstall Rustype	Rustype’ı kaldır
+Remove Rustype from Windows?	Rustype Windows’tan kaldırılsın mı?
+Finish typing before you continue. Your preferences and learned words will be kept.	Önce yazmayı bitirin. Tercihleriniz ve öğrenilen sözcükler korunacak.
+Uninstall	Kaldır
+Rustype has been removed	Rustype kaldırıldı
+Your preferences and learned words are still on this PC.	Tercihleriniz ve öğrenilen sözcükler bu bilgisayarda kaldı.
+If suggestions are missing	Öneriler görünmüyorsa
+Restarting Windows Explorer may bring back your keyboard suggestions. The taskbar will briefly disappear. Folder windows may close and file transfers may be interrupted.	Windows Gezgini’ni yeniden başlatmak klavye önerilerini geri getirebilir. Görev çubuğu kısa süre kaybolur. Klasörler kapanabilir ve dosya aktarımları kesilebilir.
+Restart Explorer	Gezgini yeniden başlat
+Finish	Bitir
+Restarting Windows Explorer…	Windows Gezgini yeniden başlatılıyor…
+Windows Explorer could not restart	Windows Gezgini yeniden başlatılamadı
+Save your work and sign out of Windows, then sign back in. If the taskbar is missing, press Ctrl + Shift + Esc and run explorer.exe from Task Manager.	Çalışmanızı kaydedin, Windows oturumunu kapatıp yeniden açın. Görev çubuğu yoksa Ctrl + Shift + Esc ile Görev Yöneticisi’ni açıp explorer.exe’yi çalıştırın.
+Rustype Settings	Rustype Ayarları
+Rustype · Quick setup	Rustype · Hızlı kurulum
+Install Rustype	Rustype’ı yükle
+Update Rustype	Rustype’ı güncelle
+Install	Yükle
+Update	Güncelle
+Installing…	Yükleniyor…
+Full Pinyin with offline learning and translations. Automatic updates are on by default. Change this in Settings.	Çevrimdışı öğrenme ve çeviriyle tam Pinyin. Otomatik güncellemeleri Ayarlar’dan kapatabilirsiniz.
+Your keyboards and Windows default will stay the same.	Klavyeleriniz ve Windows varsayılanınız korunur.
+Setting up the Windows input method and Rustype Settings.	Windows giriş yöntemi ve Rustype Ayarları kuruluyor.
+You can leave your apps open.	Uygulamalarınızı açık bırakabilirsiniz.
+Rustype is ready	Rustype hazır
+Open Rustype Settings from Start to customize typing and translations.	Yazma ve çeviri seçenekleri için Başlat’tan Rustype Ayarları’nı açın.
+Press Win + Space and select Rustype 全拼.	Win + Boşluk ile Rustype 全拼 seçin.
+Setup couldn’t finish	Kurulum tamamlanamadı
+Check that your account can install Windows input methods and try again.	Hesabınızın Windows giriş yöntemi yükleme iznini kontrol edip tekrar deneyin.
+If another installation is running, wait for it to finish.	Başka bir kurulum çalışıyorsa bitmesini bekleyin.
+Setup is already running.	Kurulum zaten çalışıyor.
+Rustype requires 64-bit Windows.	Rustype 64 bit Windows gerektirir.
+The Rustype install folder must be a regular directory.	Rustype kurulum klasörü normal bir klasör olmalıdır.
+Windows registration failed.	Windows’a kaydedilemedi.
+Retry	Tekrar dene
+Cancel	İptal
+Done	Tamam
+Close	Kapat
+Welcome to Rustype	Rustype’a hoş geldiniz
+Press Win + Space and choose Rustype 全拼.	Win + Boşluk ile Rustype 全拼 seçin.
+Try typing nihao and press Space for 你好. You can change these options anytime in Rustype Settings.	你好 için nihao yazıp Boşluk’a basın. Tercihlerinizi Rustype Ayarları’ndan değiştirebilirsiniz.
+More settings	Diğer ayarlar
+Theme	Tema
+Light	Açık
+Dark	Koyu
+Chinese output	Çince yazı
+简体  Simplified	简体  Basit
+繁體  Traditional	繁體  Geleneksel
+Full Pinyin	Tam Pinyin
+About	Hakkında
+Privacy policy	Gizlilik politikası
+Typing and translation	Yazma ve çeviri
+Suggestions and translations run on this device. Rustype skips fields marked as protected. It sends no typing data or usage analytics.	Öneriler ve çeviriler bu cihazda çalışır. Rustype korumalı alanları atlar. Yazdıklarınız ve kullanım verileriniz gönderilmez.
+Local learning	Yerel öğrenme
+To rank suggestions, Rustype saves confirmed Chinese choices, their Pinyin and usage on this device. Uninstalling keeps this history.	Rustype, sıralama için seçtiğiniz Çince sözcükleri, Pinyin’i ve kullanım sayılarını cihazınıza kaydeder. Uygulamayı kaldırınca bu bilgiler korunur.
+Update checks	Güncelleme denetimi
+By default, Rustype checks GitHub every 15 minutes. Download servers can see your IP address. Turn off automatic checks in Updates.	Rustype varsayılan olarak 15 dakikada bir GitHub’a bağlanır. Sunucular IP adresinizi görebilir. Güncellemeler’den otomatik denetimi kapatabilirsiniz.
+Manual checks use the source you set in Updates.	Elle denetimde Güncellemeler’deki kaynak kullanılır.
+View on GitHub	GitHub’da aç
+Licenses	Lisanslar
+Couldn’t open the link	Bağlantı açılamadı
+Rustype Chinese Pinyin	Rustype Çince Pinyin
+Appearance	Görünüm
+Typing	Yazma
+Updates	Güncellemeler
+Win + Space	Win + Boşluk
+Switch keyboards	Klavye değiştir
+Restore defaults	Varsayılana dön
+Restore appearance and typing defaults	Görünüm ve yazmayı sıfırla
+Reset appearance and typing preferences? Your learned words and update settings will stay in place.	Görünüm ve yazma ayarları sıfırlansın mı? Öğrenilen sözcükler ve güncelleme ayarları korunur.
+Changes apply to your next word.	Değişiklikler sonraki sözcükte geçerli olur.
+Accent color	Vurgu rengi
+Windows	Windows
+Blue	Mavi
+Teal	Turkuaz
+Violet	Mor
+Rose	Pembe
+Orange	Turuncu
+Custom	Özel
+Custom color	Özel renk
+Red	Kırmızı
+Green	Yeşil
+Apply	Uygula
+Switch Chinese / English	Çince / İngilizce geçişi
+Show language on switch	Geçişte dili göster
+Briefly show 中文 or English above the cursor.	İmlecin üstünde kısa süre 中文 veya English göster.
+Tab accepts a completion, spelling or punctuation fix.	Tamamlama ve düzeltmeler için Tab’a basın.
+Tap once to switch. Tap again to return.	Geçmek ve dönmek için bir kez basın.
+Press a key…	Tuşa basın…
+Change key	Tuşu değiştir
+Reset	Sıfırla
+Use Windows accent	Windows rengini kullan
+Candidate size	Yazı boyutu
+Relative to the Windows font	Windows yazı boyutuna göre
+Relative to the macOS font	macOS yazı boyutuna göre
+Character spacing	Harf aralığı
+Compact	Dar
+Regular	Normal
+Wide	Geniş
+Automatic English	Otomatik İngilizce
+Switch only for a recognized English word.	Yalnızca tanınan İngilizce sözcüklerde geç.
+Return to Pinyin after a pause	Bekleyince Pinyin’e dön
+Keeps your English text. Space ends the word.	İngilizce metin kalır. Boşluk sözcüğü bitirir.
+On	Açık
+Off	Kapalı
+sec	sn
+English suggestions	İngilizce öneriler
+English suggestion delay	İngilizce öneri gecikmesi
+Set to 0 ms for immediate suggestions.	Anında öneri için 0 ms seçin.
+Increase English suggestion delay	İngilizce öneri gecikmesini artır
+Decrease English suggestion delay	İngilizce öneri gecikmesini azalt
+ms	ms
+Press Tab to complete an English word.	İngilizce sözcüğü tamamlamak için Tab’a basın.
+Emoji suggestions	Emoji önerileri
+Show matching emoji alongside words.	Sözcüklerin yanında ilgili emojileri göster.
+Only completed Chinese selections are learned. Your history stays on this PC.	Yalnızca onayladığınız Çince seçimler bu cihazda öğrenilir.
+Windows  ·  Stable	Windows  ·  Kararlı
+Enter a GitHub owner/repository or an HTTPS folder.	GitHub sahibi/deposu veya HTTPS klasörü girin.
+Save	Kaydet
+No release source configured.	Güncelleme kaynağı ayarlanmadı.
+Release source saved.	Güncelleme kaynağı kaydedildi.
+Automatic updates	Otomatik güncellemeler
+Check every 15 minutes and install signed releases.	15 dakikada bir denetle ve imzalı sürümleri yükle.
+Automatic updates every 15 minutes	15 dakikada bir otomatik güncelle
+Manual update source	Elle güncelleme kaynağı
+Save a source to enable updates.	Güncellemeler için bir kaynak kaydedin.
+Ready to check for updates.	Güncellemeler denetlenebilir.
+Check for updates	Güncellemeleri denetle
+Install update	Güncellemeyi yükle
+Automatic updates use official GitHub releases. Manual installs may ask for Windows permission.	Otomatik güncellemeler resmî GitHub sürümlerini kullanır. Elle yükleme Windows izni gerektirebilir.
+Checking for updates…	Güncellemeler denetleniyor…
+Downloading…	İndiriliyor…
+Downloading	İndiriliyor
+Verifying and installing…	Doğrulanıyor ve yükleniyor…
+You're up to date.	En son sürümü kullanıyorsunuz.
+Version {0} is available.	{0} sürümü mevcut.
+Version {0} is ready to install.	{0} sürümü yüklenmeye hazır.
+Rustype has been updated. Reopen Settings to see the new version.	Rustype güncellendi. Yeni sürüm için Ayarlar’ı yeniden açın.
+The update check timed out.	Güncelleme denetimi zaman aşımına uğradı.
+Enter an HTTPS folder or a GitHub owner/repository.	HTTPS klasörü veya GitHub sahibi/deposu girin.
+Unrecognized update information.	Güncelleme bilgileri tanınmadı.
+The publisher signature is invalid.	Yayıncı imzası geçersiz.
+Invalid package size.	Paket boyutu geçersiz.
+The installer does not match its signed release.	Yükleyici imzalanan sürümle eşleşmiyor.
+Choose a release source first.	Önce bir güncelleme kaynağı seçin.
+This update host is not supported.	Bu güncelleme sunucusu desteklenmiyor.
+Unexpected download size.	Beklenmeyen indirme boyutu.
+Download exceeds the expected size.	İndirme beklenen boyutu aşıyor.
+Too many download redirects.	Çok fazla indirme yönlendirmesi.
+This release is already installed or older.	Bu sürüm zaten yüklü veya daha eski.
+Setup did not finish. Check Windows permissions and try again.	Kurulum bitmedi. Windows izinlerini kontrol edip tekrar deneyin.
+Unable to check for updates. Check your connection and try again.	Güncellemeler denetlenemedi. Bağlantınızı kontrol edip tekrar deneyin.
+Keyboard Settings	Klavye ayarları
+Open Keyboard Settings	Klavye ayarlarını aç
+Add Rustype in Keyboard → Text Input → Edit → +. Look under Chinese, Simplified. If it is missing, log out and back in.	Klavye → Metin Girişi → Düzenle → + ile Basitleştirilmiş Çince’den Rustype’ı ekleyin. Görünmüyorsa oturumu yeniden açın.
+Choose your theme and Chinese output. You can change these later in Rustype Settings.	Temayı ve Çince yazı türünü seçin. Daha sonra Ayarlar’dan değiştirebilirsiniz.
+Open installer	Yükleyiciyi aç
+Download verified. Follow the installer. Finish your word to switch engines.	İndirme doğrulandı. Yükleyiciyi izleyin. Sözcüğü bitirince yeni motor devreye girer.
+Typing updates apply automatically after a pause.	Yazma güncellemeleri kısa bir duraklamada uygulanır.
+Reload input method	Girişi yeniden yükle
+Switch to a different keyboard first, then click Reload input method.	Önce başka bir klavye seçin, sonra Girişi yeniden yükle’ye tıklayın.
+Select Rustype again in the input menu to use the installed version.	Yeni sürüm için giriş menüsünden Rustype’ı tekrar seçin.
+Quit Rustype in Activity Monitor, then select it in the input menu.	Etkinlik Monitörü’nde Rustype’ı kapatıp giriş menüsünden tekrar seçin.
+Show extra 中 / 英 button	Ek 中 / 英 düğmesi
+Quick setup	Hızlı kurulum
+Back	Geri
+Next	İleri
+Translations	Çeviriler
+Translation delay	Çeviri gecikmesi
+Hover only	Üzerine gel
+On pause	Bekle
+Look up words offline before pressing Space.	Boşluk’a basmadan önce çevrimdışı anlamına bakın.
+Space ends automatic English and returns to Pinyin.	Boşluk İngilizce sözcüğü bitirir ve Pinyin’e döner.
+Pause on a word or hover over a suggestion.	Bir sözcükte durun veya önerinin üzerine gelin.
+Move the pointer over a suggestion and wait.	İşaretçiyi önerinin üzerine getirip bekleyin.
+You can turn translations back on in Typing.	Çevirileri Yazma bölümünden açabilirsiniz.
+Pause on the highlighted word or a complete English word. Only dictionary matches appear.	Vurgulanan ya da tamamlanmış İngilizce sözcükte durun. Yalnızca sözlükteki karşılıklar gösterilir.
+Hover over a Chinese or English suggestion. Only dictionary matches appear.	Çince veya İngilizce önerinin üzerine gelin. Yalnızca sözlükteki karşılıklar gösterilir.
+Increase Translation delay	Çeviri gecikmesini artır
+Decrease Translation delay	Çeviri gecikmesini azalt
+Left-click to switch. Right-click for Settings.	Sol tıkla dili değiştir, sağ tıkla ayarları aç.
+Updates are verified before the macOS installer opens.	Güncellemeler macOS yükleyicisi açılmadan önce doğrulanır.
+Update installed	Güncelleme yüklendi
+Reopen Settings	Ayarları yeniden aç
+Update canceled	Güncelleme iptal edildi
+Update failed	Güncelleme başarısız
+Settings couldn’t be saved	Ayarlar kaydedilemedi
+Preparing files…	Dosyalar hazırlanıyor…
+Registering the keyboard…	Klavye kaydediliyor…
+Installed version	Yüklü sürüm
+Keep typing while the update downloads.	Güncelleme indirilirken yazmaya devam edebilirsiniz.
+Approve the Windows prompt to finish updating.	Güncellemeyi bitirmek için Windows istemini onaylayın.
+Check the release source	Güncelleme kaynağını kontrol edin
+Disable five-Shift shortcut	Beş Shift kısayolunu kapat
+Stops the Windows Sticky Keys prompt in all apps.	Tüm uygulamalarda Yapışkan Tuşlar uyarısını engeller.
+Windows couldn’t change the Sticky Keys shortcut.	Windows, Yapışkan Tuşlar kısayolunu değiştiremedi.
+Unavailable	Kullanılamıyor
+Setup will switch to Rustype so you can try it. Your Windows default stays the same.	Denemeniz için Rustype seçilecek. Windows varsayılanı değişmez.
+Waiting for administrator approval…	Yönetici onayı bekleniyor…
+Rustype is active. Try typing below.	Rustype etkin. Aşağıda deneyin.
+Try nihao + Space → 你好	nihao + Boşluk → 你好
+Other Pinyin keyboards	Diğer Pinyin klavyeleri
+Want to use only Rustype? Removing other keyboards is optional.	Yalnızca Rustype mı? Diğer klavyeleri kaldırmak isteğe bağlıdır.
+Microsoft Pinyin	Microsoft Pinyin
+Remove	Kaldır
+Add back	Geri ekle
+Removed from input menu	Giriş menüsünden kaldırıldı
+Remove keyboard	Klavyeyi kaldır
+Keyboard unchanged	Klavye değişmedi
+Remove this keyboard from your input menu? The language and app stay installed. You can add it back in Windows language settings.	Klavye giriş menüsünden kaldırılsın mı? Dil ve uygulama korunur. Klavyeyi Windows dil ayarlarından geri ekleyebilirsiniz.
+Keep any keyboards you still use. You can add them back in Windows language settings.	Kullandığınız klavyeleri koruyun. Windows dil ayarlarından geri ekleyebilirsiniz.
+Select Rustype first, then try again or use Windows language settings.	Önce Rustype’ı seçin. Tekrar deneyin veya Windows dil ayarlarına gidin.
+Remove this input source? Its app stays installed. You can add it back in Keyboard Settings.	Bu giriş kaynağı kaldırılsın mı? Uygulama korunur. Klavye ayarlarından geri ekleyebilirsiniz.
+Select Rustype first, then try again or open Keyboard Settings.	Önce Rustype’ı seçin. Tekrar deneyin veya klavye ayarlarını açın.
+You can add keyboards back in Keyboard Settings.	Klavyeleri Klavye ayarlarından geri ekleyebilirsiniz.
+Backup	Yedekleme
+Personal dictionary	Kişisel sözlük
+Preferences	Tercihler
+Import	İçe aktar
+Export	Dışa aktar
+Merge learned words and usage counts.	Öğrenilen sözcükleri ve kullanım sayılarını birleştir.
+Appearance, language and typing options.	Görünüm, dil ve yazma seçenekleri.
+Keep your backup private	Yedeğinizi gizli tutun
+Files are readable text. Save them in a private folder. Rustype does not upload them.	Dosyalar düz metindir. Özel bir klasöre kaydedin. Rustype bu dosyaları yüklemez.
+Windows and Mac share the same format. Shortcuts, update settings and system keyboards stay unchanged.	Windows ve Mac aynı biçimi kullanır. Kısayollar, güncellemeler ve sistem klavyeleri değişmez.
+Merge this dictionary? Existing words are kept.	Sözlük birleştirilsin mi? Mevcut sözcükler korunur.
+Replace appearance and typing preferences with this backup?	Görünüm ve yazma tercihleri bu yedekle değiştirilsin mi?
+Import complete.	İçe aktarma tamamlandı.
+Export complete.	Dışa aktarma tamamlandı.
+Transfer failed. Check the file, folder and installed version, then try again.	Aktarım başarısız. Dosyayı, klasörü ve yüklü sürümü kontrol edip tekrar deneyin.
+Use alongside Chinese and English.	Çince ve İngilizce ile birlikte kullan.
+Switch typing language	Yazma dilini değiştir
+Show the language above the cursor.	Dili imlecin üstünde göster.
+Show extra language button	Ek dil düğmesi
+Automatic switching	Otomatik geçiş
+Switch only for a recognized word.	Yalnızca tanınan sözcüklerde geç.
+Keep your text. Space ends the word.	Metin korunur. Boşluk sözcüğü bitirir.
+Word suggestions	Sözcük önerileri
+Press Tab for completions and spelling fixes.	Öneri ve düzeltmeler için Tab’a basın.
+Word suggestion delay	Öneri gecikmesi
+Space ends the word and returns to Pinyin.	Boşluk sözcüğü bitirir ve Pinyin’e döner.
+Pause on the highlighted word or a complete word to look it up offline.	Çevrimdışı anlamı için vurgulanan veya tamamlanmış sözcükte durun.
+Hover over a suggestion to look it up offline.	Çevrimdışı anlamı için önerinin üzerine gelin.
+Candidate shortcuts	Aday kısayolları
+Ctrl + Shift + P to pin, D to demote or F to forget the highlighted Chinese candidate.	Seçili Çince adayı sabitlemek için Ctrl + Shift + P, geri almak için D, unutmak için F tuşunu kullanın.
+Language packs	Dil paketleri
+Add from GitHub	GitHub’dan ekle
+Paste a public GitHub repository link. Only install packs from authors you trust.	Herkese açık bir GitHub deposu yapıştırın. Yalnızca güvendiğiniz yazarların paketlerini yükleyin.
+Remove language pack?	Dil paketi kaldırılsın mı?
+Could not add this pack. Check the link and the latest release.	Paket eklenemedi. Bağlantıyı ve son sürümü kontrol edin.
+Windows 10 version 1809 or newer and .NET Framework 4.8 are required.	Windows 10 sürüm 1809 veya üzeri ve .NET Framework 4.8 gerekir.
