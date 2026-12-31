@@ -48,8 +48,8 @@ Theme	Tema
 Light	Açık
 Dark	Koyu
 Chinese output	Çince yazı
-简体  Simplified	简体  Basit
-繁體  Traditional	繁體  Geleneksel
+简体  Simplified	Basit
+繁體  Traditional	Geleneksel
 Full Pinyin	Tam Pinyin
 About	Hakkında
 Privacy policy	Gizlilik politikası
@@ -249,7 +249,7 @@ Candidate shortcuts	Aday kısayolları
 Ctrl + Shift + P to pin, D to demote or F to forget the highlighted Chinese candidate.	Seçili Çince adayı sabitlemek için Ctrl + Shift + P, geri almak için D, unutmak için F tuşunu kullanın.
 Language packs	Dil paketleri
 Add from GitHub	GitHub’dan ekle
-Paste a public GitHub repository link. Only install packs from authors you trust.	Herkese açık bir GitHub deposu yapıştırın. Yalnızca güvendiğiniz yazarların paketlerini yükleyin.
+Paste a public GitHub repository link. Only install packs from authors you trust.	Güvendiğiniz bir yazarın herkese açık GitHub depo bağlantısını yapıştırın.
 Remove language pack?	Dil paketi kaldırılsın mı?
 Could not add this pack. Check the link and the latest release.	Paket eklenemedi. Bağlantıyı ve son sürümü kontrol edin.
 Windows 10 version 1809 or newer and .NET Framework 4.8 are required.	Windows 10 sürüm 1809 veya üzeri ve .NET Framework 4.8 gerekir.
